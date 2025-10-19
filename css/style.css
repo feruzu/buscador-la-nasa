@@ -1,0 +1,41 @@
+main {
+    min-height: calc(100vh - 160px);
+  }
+
+body {
+  background-color: #f8f9fa;
+}
+
+#contenedor {
+  margin-top: 2rem;
+}
+
+.card {
+  height: 100%;
+  transition: transform 0.2s ease-in-out;
+}
+
+.card:hover {
+  transform: scale(1.03);
+}
+
+.card-body {
+  height: 220px; 
+  overflow-y: auto;
+  scrollbar-width: thin; 
+}
+
+.card-body::-webkit-scrollbar {
+  width: 6px;
+}
+.card-body::-webkit-scrollbar-thumb {
+  background-color: rgba(0, 0, 0, 0.2);
+  border-radius: 3px;
+}
+
+.card img {
+  height: 220px;
+  object-fit: cover;
+}
+
+
